@@ -149,9 +149,9 @@ To keep the project realistic for a five-week graduation timeline, the following
 
 | Phase | Status |
 |-------|--------|
-| Week 1: Research & Planning | ⬜ Not started |
-| Week 2: UX Foundations | ⬜ Not started |
-| Week 3: UI Design & Prototype | ⬜ Not started |
+| Week 1: Research & Planning | ✅ Completed (empathy maps, user journeys, How Might We, sitemap, MVP scope) |
+| Week 2: UX Foundations | 🟨 In progress (sitemap and journeys done; wireframe page set up in Figma) |
+| Week 3: UI Design & Prototype | 🟨 In progress (UI screens, design system, and a clickable prototype built in Figma; final polish ongoing) |
 | Week 4: Development & Testing | ⬜ Not started |
 | Week 5: Finalization | ⬜ Not started |
 
@@ -173,11 +173,12 @@ Ideas that could be explored after the initial version:
 
 ## 🔗 Project Links
 
-- **Figma:** [Add Figma Link Here]
+- **Figma (design file):** [Final Project Sakanly](https://www.figma.com/design/Mhupky6UXoxXjFVhy3rawO/Final-Project-Sakanly)
+- **Prototype:** in the same Figma file, page `05 Prototype` (press Play in Figma)
 - **Google Drive:** [Add Google Drive Link Here]
-- **Prototype:** [Add Prototype Link Here]
 - **Demo:** [Add Demo Link Here]
 
 ---
 
 <p align="center">Made with ❤️ by the Sakanly team as a graduation project.</p>
+
